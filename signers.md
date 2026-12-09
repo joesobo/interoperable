@@ -3,6 +3,7 @@
 - [AgentsORG](https://agents.org.in/): .yaml
 - [Anisota](https://anisota.net/): atproto
 - [any](https://any.org/): any-sync
+- [Caldera](https://calderacanvas.com/): .md, .mmd
 - [Cecil](https://cecil.app/): .md, .yaml
 - [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, acp
 - [Desk](https://desk.ouroboros.bot/): .md, .yaml, .base, git, mcp
